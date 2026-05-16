@@ -1,0 +1,17 @@
+FCFS Path: [50, 82, 170, 43, 140, 24, 16, 190]
+FCFS Total Head Movement: 642
+
+SSTF Path: [50, 43, 24, 16, 82, 140, 170, 190]
+SSTF Total Head Movement: 208
+
+SCAN Path: [50, 82, 140, 170, 190, 199, 43, 24, 16]
+SCAN Total Head Movement: 332
+
+C-SCAN Path: [50, 82, 140, 170, 190, 199, 0, 16, 24, 43]
+C-SCAN Total Head Movement: 391
+
+=== Karşılaştırma ===
+FCFS: 642
+SSTF: 208
+SCAN: 332
+C-SCAN: 391

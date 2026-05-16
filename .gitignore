@@ -1,0 +1,9 @@
+# Python sanal ortam klasörü
+venv/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Mac OS sistem dosyaları
+.DS_Store

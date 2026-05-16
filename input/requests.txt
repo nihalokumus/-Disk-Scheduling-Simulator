@@ -1,0 +1,4 @@
+start=50
+direction=right
+disk_size=200
+requests=82,170,43,140,24,16,190
