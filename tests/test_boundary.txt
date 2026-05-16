@@ -1,0 +1,15 @@
+Test 2: Sınır Durumu
+
+Girdi:
+start=199
+direction=left
+disk_size=200
+requests=0,1,198
+
+Beklenen Sonuç:
+Disk sınırları 0 ile 199 arasındadır.
+Başlangıç konumu disk sınırının en sonundadır.
+Program hata vermeden çalışmalıdır.
+
+Açıklama:
+Bu test, disk kafasının sınır değerden başladığı durumda algoritmaların doğru çalışıp çalışmadığını kontrol eder.

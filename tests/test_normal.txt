@@ -1,0 +1,16 @@
+Test 1: Normal Durum
+
+Girdi:
+start=50
+direction=right
+disk_size=200
+requests=82,170,43,140,24,16,190
+
+Beklenen Sonuç:
+FCFS Total Head Movement: 642
+SSTF Total Head Movement: 208
+SCAN Total Head Movement: 332
+C-SCAN Total Head Movement: 391
+
+Açıklama:
+Bu testte normal bir disk istek listesi kullanılmıştır. Dört algoritmanın da çalıştığı ve toplam kafa hareketini hesapladığı görülür.

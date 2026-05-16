@@ -64,3 +64,4 @@ yönetir:
 Kod içinde yorum satırlarıyla `process`, `file system` ve `scheduling`
 kavramları açıklanmıştır. Bu kavramlar, disk isteklerinin işletim sistemi
 tarafından nasıl yönetildiğini anlamak için önemlidir.
+

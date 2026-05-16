@@ -1,0 +1,16 @@
+Test 3: Hatalı Girdi Durumu
+
+Girdi:
+start=50
+direction=up
+disk_size=200
+requests=82,170,43
+
+Beklenen Sonuç:
+Program hata mesajı vermelidir.
+
+Beklenen Hata:
+Hata: direction must be either 'left' or 'right'.
+
+Açıklama:
+Bu testte direction değeri hatalı verilmiştir. Programın exception handling ile hatayı yakalaması beklenir.

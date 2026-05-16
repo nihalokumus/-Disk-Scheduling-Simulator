@@ -1,5 +1,10 @@
 import os
 
+# Ogrenci Adi Soyadi: Nihal Okumus
+# Ogrenci Numarasi: 1220606011
+# Odev Numarasi: 26
+# Odev Adi: Disk Scheduling Simulator
+# Tarih: 17.05.202
 
 # Bir process, isletim sisteminde calisan programdir. Bu projede her disk istegi,
 # bir process'in diskten veri okuma/yazma istegi gibi dusunulebilir.
